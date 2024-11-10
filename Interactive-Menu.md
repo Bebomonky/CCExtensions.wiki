@@ -18,7 +18,7 @@ require("Mods.Extensions.ExtensionMan");
 ```
 ## Create
 ```
-self.Menu = require("Mods.Extensions.imenu.core");
+self.Menu = table.Copy(require("Mods.Extensions.imenu.core"));
 self.Menu:Initialize();
 ```
 
