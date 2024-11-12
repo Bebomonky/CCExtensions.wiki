@@ -165,7 +165,7 @@ pBar.OnComplete = function(entity)
 	pBar.IsRunning = false;
 end
 
-pBar.OnProgress = function(entity, screen)
+pBar.Think = function(entity, screen)
 	if pBar.IsRunning then
 		if pBar.Timer:IsPastSimMS(pBar.Delay) then
 			pBar:SetFraction(pBar:GetFraction() + 0.05);
