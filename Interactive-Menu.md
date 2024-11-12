@@ -160,12 +160,12 @@ pBar.Delay = 1000;
 pBar.IsRunning = false;
 pBar:SetFraction(0);
 
-pBar.OnComplete = function(entity)
+pBar.OnComplete = function()
 	pBar:SetText("Completed!");
 	pBar.IsRunning = false;
 end
 
-pBar.Think = function(entity, screen)
+pBar.Think = function()
 	if pBar.IsRunning then
 		if pBar.Timer:IsPastSimMS(pBar.Delay) then
 			pBar:SetFraction(pBar:GetFraction() + 0.05);
